@@ -1,0 +1,16 @@
+# Walking stack (walk_*.py). Local CPU:  python3 -m venv --system-site-packages .venv-walk
+#   && .venv-walk/bin/pip install -r requirements-walk.txt   (torch + pycairo come from the system)
+# Amarel GPU: see amarel/setup_env.sh (adds jax[cuda12] and mujoco-warp).
+mujoco==3.13.0
+mujoco-mjx==3.13.0
+playground==0.2.0
+jax==0.9.2
+jaxlib==0.9.2
+brax==0.14.2
+flax==0.12.6
+optax==0.2.8
+orbax-checkpoint==0.12.5
+warp-lang==1.17.0
+mujoco-menagerie==2026.9.0
+numpy==2.4.4
+scipy==1.17.1

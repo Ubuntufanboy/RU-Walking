@@ -1,0 +1,18 @@
+# environments and caches
+.venv*/
+venvs/
+__pycache__/
+*.pyc
+
+# generated data, checkpoints and media
+results*/
+logs/
+checkpoints/
+*.npz
+*.mp4
+gpu_util.*.csv
+*.out
+
+# third-party assets fetched at run time (see assets/README)
+assets/g1_motion.pt
+assets/spot

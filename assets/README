@@ -1,0 +1,8 @@
+g1_motion.pt
+  Unitree's pretrained G1 locomotion policy (TorchScript, LSTM 64 + MLP 32, 47-D obs, 12 leg actions).
+  Source:  https://github.com/unitreerobotics/unitree_rl_gym/blob/main/deploy/pre_train/g1/motion.pt
+  License: BSD 3-Clause, Copyright (c) 2016-2023 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics")
+  Observation/gains follow deploy/deploy_mujoco/deploy_mujoco.py and configs/g1.yaml in that repo
+  (reimplemented in walk_policy.UnitreeWalker).
+
+spot -> mujoco_menagerie Boston Dynamics Spot (earlier experiments).
