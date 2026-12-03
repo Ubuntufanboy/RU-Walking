@@ -10,7 +10,7 @@ PPO walking on rough terrain with piezoelectric soles and a 3D LiDAR, plus world
 ![JAX + MJX](https://img.shields.io/badge/JAX-MJX%20%2F%20Warp-A142F4)
 ![Brax PPO](https://img.shields.io/badge/RL-Brax%20PPO-ff6f00)
 
-<img src="docs/media/walk.gif" width="720" alt="The G1 walking over bumpy terrain, LiDAR returns overlaid, sole taxels glowing">
+<img src="docs/media/walk.webp" width="720" alt="The G1 walking over bumpy terrain, LiDAR returns overlaid, sole taxels glowing">
 
 <sub>Chase view: LiDAR returns are overlaid on the terrain and the sole taxels glow with piezo voltage.</sub>
 
@@ -100,7 +100,7 @@ Alongside the PPO walker, this repo explores learning the body's dynamics from s
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="docs/media/babble.gif" alt="Spot quadruped motor babbling"><br><sub>Early motor babbling on Spot.</sub></td>
+<td width="50%" align="center"><img src="docs/media/babble.webp" alt="Spot quadruped motor babbling"><br><sub>Early motor babbling on Spot.</sub></td>
 <td width="50%" align="center"><img src="docs/media/g1_babbling.webp" alt="G1 on a gantry babbling"><br><sub>Entropy-seeking babbling on the gantry-mounted G1.</sub></td>
 </tr>
 </table>
@@ -109,7 +109,7 @@ Alongside the PPO walker, this repo explores learning the body's dynamics from s
 
 **3. Plan through it.** MPC uses the learned model to reach target IMU poses. Purple is the model's imagined rollout, white is real physics.
 
-<p align="center"><img src="docs/media/imu_world_model.gif" width="720" alt="Imagined (purple) and real (white) G1 reaching the same target pose"></p>
+<p align="center"><img src="docs/media/imu_world_model.webp" width="720" alt="Imagined (purple) and real (white) G1 reaching the same target pose"></p>
 
 | Final IMU orientation error (16 target poses × 10 IMUs) | |
 |---|---|
